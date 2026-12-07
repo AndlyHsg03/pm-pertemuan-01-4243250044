@@ -16,15 +16,17 @@ Tools • Dart 3.13.5 • DevTools 2.60.0
 
 ## Hasil `flutter doctor`
 ```text
-[✓] Flutter (Channel stable, 3.47.7, on Microsoft Windows 11, locale en-US)
-[✓] Windows Version (Windows 11 or higher, 26H2)
+[✓] Flutter (Channel stable, 3.47.7, on Microsoft Windows [Version 10.0.26300.9818], locale en-US)
+[✓] Windows Version (Windows 11 or higher, 26H2, 2009)
 [✗] Android toolchain - cmdline-tools component is missing
 [✓] Chrome - develop for the web
 [✗] Visual Studio - not installed (needed for Windows desktop development)
-[✓] Connected device (3 available; one device is offline)
+[✓] Connected device (4 available)
 [✓] Network resources
+
+! Doctor found issues in 2 categories.
 ```
-Screenshot hasil `flutter doctor` belum disertakan. Simpan screenshot perintah tersebut sebagai `screenshots/flutter-doctor.png` sebelum mengumpulkan tugas.
+![Hasil flutter doctor](screenshots/flutter-doctor.png)
 
 ## Tangkapan layar aplikasi berjalan
 ![aplikasi](screenshots/aplikasi.png)
